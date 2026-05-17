@@ -58,3 +58,7 @@ content-moderation-system
 
 ```bash
 git clone https://github.com/vasanthkrupa6-web/text-moderation-project.git
+
+## Live Demo
+
+https://text-moderation-project-cqdcoyr7uf756dhkzb5q2g.streamlit.app/
