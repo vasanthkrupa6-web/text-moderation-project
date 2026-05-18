@@ -1,4 +1,4 @@
-# 🤖 AI Toxic Comment Detector
+# 🤖 AI Toxic Comments or messages evaluator
 
 An AI-powered Toxic Comment Detection System built using Machine Learning and NLP.
 
