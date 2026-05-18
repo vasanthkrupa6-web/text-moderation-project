@@ -4,7 +4,7 @@ import pandas as pd
 
 # Page settings
 st.set_page_config(
-    page_title="AI Toxic Comment Detector",
+    page_title="AI Toxic Text Evaluator",
     page_icon="🤖",
     layout="centered"
 )
