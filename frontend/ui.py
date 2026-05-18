@@ -16,7 +16,7 @@ model = pickle.load(open("models/model.pkl", "rb"))
 vectorizer = pickle.load(open("models/vectorizer.pkl", "rb"))
 
 # Title
-st.title("🤖 AI Toxic Comment Detector")
+st.title("🤖 AI Toxic Messages Evaluator")
 
 st.markdown(
     "### Detect toxic comments using Machine Learning and NLP"
